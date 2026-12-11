@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://github.com/aleksey56rs56-lab.png" width="112" alt="Alexey">
+  <img src="assets/banner.jpg" width="820" alt="Teiker"><br>
+  <img src="assets/avatar.png" width="88" alt="Teiker">
   <h1>Alexey · Teiker</h1>
   <p><b>Разработчик десктопных приложений и Discord-ботов</b></p>
   <p>Делаю инструменты, которые убирают рутину: помощник по правилам, Discord-боты и эксперименты с AI.</p>
