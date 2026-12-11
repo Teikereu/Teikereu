@@ -7,26 +7,26 @@
 
   <p>
     <a href="https://t.me/teikerrr"><img src="https://img.shields.io/badge/Telegram-%40teikerrr-26A5E4?logo=telegram&amp;logoColor=white" alt="Telegram"></a>
-    <a href="https://github.com/aleksey56rs56-lab?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-181717?logo=github&amp;logoColor=white" alt="Проекты"></a>
+    <a href="https://github.com/Teikereu?tab=repositories"><img src="https://img.shields.io/badge/GitHub-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-181717?logo=github&amp;logoColor=white" alt="Проекты"></a>
   </p>
 </div>
 
 ## Главный проект
 
-<a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker">
-  <img src="https://raw.githubusercontent.com/aleksey56rs56-lab/Hepler_by_teiker/main/docs/screenshot.png" width="620" alt="Helper by Teiker">
+<a href="https://github.com/Teikereu/Hepler_by_teiker">
+  <img src="https://raw.githubusercontent.com/Teikereu/Hepler_by_teiker/main/docs/screenshot.png" width="620" alt="Helper by Teiker">
 </a>
 
 **Helper by Teiker** — неофициальный помощник по правилам и законам проекта «Россия Онлайн». Поиск по пунктам и статьям, разбор ситуаций, голосовой ввод, мини-режим поверх игры и автообновление.
 
-[Скачать](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest) · [Релизы](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases) · [Issues](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/issues)
+[Скачать](https://github.com/Teikereu/Hepler_by_teiker/releases/latest) · [Релизы](https://github.com/Teikereu/Hepler_by_teiker/releases) · [Issues](https://github.com/Teikereu/Hepler_by_teiker/issues)
 
 ## Ещё в работе
 
-- [teiker_ai](https://github.com/aleksey56rs56-lab/teiker_ai) — эксперименты на Python.
-- [Ayame_bot](https://github.com/aleksey56rs56-lab/Ayame_bot) — Discord-бот для дней рождения семьи Ayme.
-- [mironovy_bot](https://github.com/aleksey56rs56-lab/mironovy_bot) — Discord-бот заявок семьи Mironovy.
-- [amateru](https://github.com/aleksey56rs56-lab/amateru) — проект на JavaScript.
+- [teiker_ai](https://github.com/Teikereu/teiker_ai) — эксперименты на Python.
+- [Ayame_bot](https://github.com/Teikereu/Ayame_bot) — Discord-бот для дней рождения семьи Ayme.
+- [mironovy_bot](https://github.com/Teikereu/mironovy_bot) — Discord-бот заявок семьи Mironovy.
+- [amateru](https://github.com/Teikereu/amateru) — проект на JavaScript.
 
 ## Стек
 
@@ -39,7 +39,7 @@
 ## Связь
 
 - Telegram — [@teikerrr](https://t.me/teikerrr): вопросы, идеи и содействие в улучшении проектов.
-- GitHub — [issues](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/issues) и pull requests.
+- GitHub — [issues](https://github.com/Teikereu/Hepler_by_teiker/issues) и pull requests.
 
 ---
 
