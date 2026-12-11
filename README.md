@@ -26,7 +26,7 @@
 - [teiker_ai](https://github.com/aleksey56rs56-lab/teiker_ai) — эксперименты на Python.
 - [Ayame_bot](https://github.com/aleksey56rs56-lab/Ayame_bot) — Discord-бот для дней рождения семьи Ayme.
 - [mironovy_bot](https://github.com/aleksey56rs56-lab/mironovy_bot) — Discord-бот заявок семьи Mironovy.
-- [amateru](https://github.com/aleksey56rs56-lab/amateru), [topsite](https://github.com/aleksey56rs56-lab/topsite) — веб-проекты на JavaScript.
+- [amateru](https://github.com/aleksey56rs56-lab/amateru) — проект на JavaScript.
 
 ## Стек
 
